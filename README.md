@@ -8,6 +8,21 @@
 
 ---
 
+## 💫 About Me
+
+I'm an **AI Platform Engineer** passionate about building scalable AI platforms, automating cloud infrastructure, and enabling **production-ready** machine learning systems with  **8+ years** of professional experience. 
+
+- 🤖 AI Platform Engineer passionate about scalable AI infrastructure
+- ☁️ Cloud Native & Platform Engineering Enthusiast
+- 🚀 Building AI Platforms and Internal Developer Platforms
+- 🔄 Experienced in DevOps, MLOps, Kubernetes, and CI/CD
+- 📦 Automating infrastructure using Infrastructure as Code
+- 🐳 Kubernetes • Docker • Helm • ArgoCD
+- 🧠 Currently exploring LLMs, RAG, Agentic AI, and AI Platform Engineering
+- 🌱 Always learning something new.
+
+---
+
 ## 🔥 GitHub Streak
 
 <p align="center">
