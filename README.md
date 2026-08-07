@@ -8,6 +8,26 @@
 
 ---
 
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=mangeshgajbhiye&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mangeshgajbhiye&theme=react-dark"/>
+
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
