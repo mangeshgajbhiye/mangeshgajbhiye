@@ -63,7 +63,7 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 
 ---
 
-## 🔥 GitHub Streak
+<!-- ## 🔥 GitHub Streak
 
 <p align="center">
 
@@ -79,7 +79,7 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mangeshgajbhiye&theme=react-dark"/>
 
-</p>
+</p> -->
 
 ---
 
