@@ -23,6 +23,18 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 
 ---
 
+## 🌐 Connect With Me
+
+<div align="center">
+  
+[![Website](https://img.shields.io/badge/Website-mangeshgajbhiye.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mangeshgajbhiye.github.io/mangesh-gajbhiye/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mangesh-gajbhiye-285831201/)
+[![Email](https://img.shields.io/badge/Email-mangeshbd3@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mangeshbd3@gmail.com)
+
+</div>  
+
+---
+
 ## 🛠️ Tech Stack
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
@@ -68,18 +80,6 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mangeshgajbhiye&theme=react-dark"/>
 
 </p>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-  
-[![Website](https://img.shields.io/badge/Website-mangeshgajbhiye.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mangeshgajbhiye.github.io/mangesh-gajbhiye/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mangesh-gajbhiye-285831201/)
-[![Email](https://img.shields.io/badge/Email-mangeshbd3@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mangeshbd3@gmail.com)
-
-</div>
 
 ---
 
