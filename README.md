@@ -37,11 +37,9 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 
 ## 🛠️ Tech Stack
 <p align="left">
-  <!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
-     alt="AWS"
-     width="50"
-     height="50"/>
+  
+  <img src="https://skillicons.dev/icons?i=aws"
+       alt="AWS" width="45" height="45"/>
   <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" title="GCP" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="docker" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" title="Kubernetes" width="40" height="40"/>
