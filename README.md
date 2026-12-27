@@ -98,7 +98,7 @@ I'm an **AI Platform Engineer** passionate about building scalable AI platforms,
 
 <h3 align="center">
   
-⭐ **If you like my work, consider following me and starring my repositories!**
+🚀 **Explore my repositories, discover my work and ⭐ star the projects you find valuable. Every star motivates me to build, innovate, and share more!**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mangeshgajbhiye&color=brightgreen&style=flat-square)
 
